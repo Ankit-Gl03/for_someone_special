@@ -29,7 +29,7 @@ def login():
             return redirect(url_for('welcome'))
         else:
             # FAILURE: Show an error message
-            error = "Wrong passcode! Hint: It's Valentine's Day! 🐻"
+            error = "Wrong passcode! Hint: It's our Anniverdarry! 🐻"
 
     return render_template('login.html', error=error)
 
@@ -102,5 +102,6 @@ if __name__ == '__main__':
 #we can create a landing page for the website which will featurre a bubu image which will move 
 #its head and trace the cursor and say welcome to the valentine's day surprise for miauu
 # and then it will show a button which will say click to start and when she clicks it will take her to the main page where the dudu image is and the yes no buttons are there
+
 
 #we can add some music too - Sad song by we the kings
