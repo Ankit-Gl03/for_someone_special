@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chapter 1: The Ice</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='elements.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="cryo-theme">
+
+    <div id="particle-container"></div>
+
+    <div class="element-card">
+        <svg class="element-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+        </svg>
+
+        <h1>The Silent Winter</h1>
+        
+        <p>
+            The world falls quiet under the snow,<br>
+            a silent winter that freezes time itself.<br>
+            Yet, you are the warmth that defies the cold,<br>
+            guiding me to the end of this long journey.<br>
+            Now miauu, only one question remains...
+        </p>
+
+        <a href="{{ url_for('proposal') }}" class="next-btn">Only one question remains...</a>
+    </div>
+
+    <script src="{{ url_for('static', filename='elements.js') }}"></script>
+</body>
+</html>

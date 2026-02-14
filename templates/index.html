@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Valentine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head> -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Valentine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+    <link rel="preload" href="{{ url_for('static', filename='images/ask.gif') }}" as="image">
+    <link rel="preload" href="{{ url_for('static', filename='images/yes.gif') }}" as="image">
+</head>
+<body class="page-enter">
+    <!-- ``` -->
+
+<!-- ### Step 3: Speed Up the Transition (Optional but Recommended)
+The 0.8s transition might be *too* slow, making the user feel like they are waiting. A faster "snap" feels more responsive.
+
+In `static/style.css`, change the `0.8s` to `0.5s` in your animation classes:
+
+```css
+.page-exit {
+    /* Changed from 0.8s to 0.5s for a snappier feel */
+    animation: slickExit 0.5s forwards cubic-bezier(0.22, 1, 0.36, 1);
+} -->
+
+<!-- .page-enter {
+    /* Changed from 0.8s to 0.5s */
+    animation: slickEnter 0.5s forwards cubic-bezier(0.22, 1, 0.36, 1);
+} -->
+<body class="page-enter"></body>
+    <div class="container">
+        <div class="gif-container">
+            <img id="bubu-gif" src="{{ url_for('static', filename='images/ask.gif') }}" alt="Cute Bubu">
+        </div>
+
+        <h1 id="question">Will you be my Valentine? 🌹</h1>
+
+        <div class="btn-group">
+            <button id="yes-btn" onclick="sayYes()">Yes! 💖</button>
+            <!-- <button id="no-btn" onmouseover="moveButton()">No 💔</button> -->
+            <button id="no-btn">No 💔</button>
+        </div>
+        <audio id="no-sound" src="{{ url_for('static', filename='audio/proposal/fah.mp3') }}"></audio>
+        <audio id="yes-sound" src="{{ url_for('static', filename='audio/proposal/yipeee.mp3') }}"></audio>
+    </div>
+    <div id="bonus-container" style="display: none; margin-top: 30px;">
+    <p style="color: #ff4d6d; font-size: 1.2rem;">✨ Bonus Level Unlocked! ✨</p>
+    <a href="{{ url_for('memories') }}" class="next-btn" style="background: linear-gradient(90deg, #d4af37, #f3d675); color: #1c2335;">
+        Open The Adventure Log 📖
+    </a>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

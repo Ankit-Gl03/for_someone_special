@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Our Adventure Log</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='memories.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="wish-background"></div>
+
+    <div class="album-container">
+        <h1>✨ Our Journey ✨</h1>
+        
+        <div class="photo-frame">
+            <img id="current-image" class="media-content" src="" alt="Memory" style="display: none;">
+            
+            <video id="current-video" class="media-content" autoplay loop muted playsinline style="display: none;">
+                <source src="" type="video/mp4">
+            </video>
+            
+            <button class="nav-btn prev" id="prev-btn">❮</button>
+            <button class="nav-btn next" id="next-btn">❯</button>
+        </div>
+
+        <div class="music-player">
+            <p>Now Playing: <span id="song-title">Our Song.mp3</span> 🎵</p>
+            <button id="music-btn">Pause ⏸</button>
+        </div>
+    </div>
+
+    <audio id="album-music" loop>
+        <source src="{{ url_for('static', filename='audio/memories/Sad_song.mp3') }}" type="audio/mpeg">
+    </audio>
+
+    <script src="{{ url_for('static', filename='memories.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chapter 1: The Fire</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='elements.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="pyro-theme">
+
+    <div id="particle-container"></div>
+
+    <div class="element-card">
+        <svg class="element-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+        </svg>
+
+        <h1>The Hidden Flame</h1>
+        
+        <p>
+            They say fire destroys, but for me, it creates.<br>
+            You are the hidden flame<br>
+            that warms my soul from the inside out.<br>
+            A passion that doesn't need to roar to be felt,<br>
+            but burns steadily, never flickering,<br>
+            guiding me through the darkest nights.
+        </p>
+
+        <a href="{{ url_for('cryo') }}" class="next-btn">Journey to Snezhnaya ➔</a>
+    </div>
+
+    <script src="{{ url_for('static', filename='elements.js') }}"></script>
+</body>
+</html>

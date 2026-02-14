@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Secret Access Required 🔒</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+</head>
+<body class="login-body">
+
+    <div id="emoji-container"></div>
+    
+    <div class="background-grid">
+        <div class="grid-column">
+            <img src="{{ url_for('static', filename='images/grid/pic1.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic2.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic3.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic4.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic5.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic6.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic7.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic8.jpg') }}">
+            
+            <img src="{{ url_for('static', filename='images/grid/pic1.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic2.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic3.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic4.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic5.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic6.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic7.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic8.jpg') }}">
+        </div>
+
+        <div class="grid-column">
+            <img src="{{ url_for('static', filename='images/grid/pic9.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic10.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic11.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic12.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic13.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic14.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic15.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic16.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic17.jpg') }}">
+
+            <img src="{{ url_for('static', filename='images/grid/pic9.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic10.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic11.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic12.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic13.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic14.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic15.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic16.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic17.jpg') }}">
+        </div>
+
+        <div class="grid-column">
+            <img src="{{ url_for('static', filename='images/grid/pic18.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic19.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic20.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic21.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic22.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic23.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic24.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic25.jpg') }}">
+
+            <img src="{{ url_for('static', filename='images/grid/pic18.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic19.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic20.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic21.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic22.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic23.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic24.jpg') }}">
+            <img src="{{ url_for('static', filename='images/grid/pic25.jpg') }}">
+        </div>
+    </div>
+
+    <div class="login-container">
+        <h1>🔐 VIP Access Only 🔐</h1>
+        <p>Enter the secret code to see your surprise!</p>
+        
+        <form method="POST">
+            <input type="text" name="passcode" placeholder="Hint: Our Anniversary (MMYYYY)" required>
+            <button type="submit" class="start-btn">Unlock</button>
+        </form>
+
+        {% if error %}
+            <p class="error-msg">{{ error }}</p>
+        {% endif %}
+    </div>
+
+    <script src="{{ url_for('static', filename='logintwink.js') }}"></script>
+
+</body>
+
+</html>
