@@ -1,0 +1,135 @@
+/* --- GENSHIN WISH THEME --- */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', serif;
+    overflow: hidden;
+    background-color: #0d1117;
+}
+
+/* 1. Animated Sky Background */
+.wish-background {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    /* Deep Space Blue/Purple Gradient */
+    background: linear-gradient(135deg, #181c2f 0%, #2a254b 50%, #4b3d63 100%);
+    z-index: -1;
+}
+
+/* 2. Main Container */
+.album-container {
+    text-align: center;
+    width: 800px;
+    max-width: 90%;
+    z-index: 10;
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn { to { opacity: 1; } }
+
+h1 {
+    color: #fff;
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px #d4af37, 0 0 30px #f3d675; /* Gold Glow */
+}
+
+/* 3. The Photo Frame (5-Star Item Style) */
+.photo-frame {
+    position: relative;
+    width: 100%;
+    height: 500px; /* Adjust height based on your photos */
+    
+    /* Glass Effect */
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    
+    /* Gold Border */
+    border: 4px solid #d4af37;
+    border-radius: 10px;
+    box-shadow: 0 0 50px rgba(212, 175, 55, 0.3); /* Gold ambient light */
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* The Image Itself */
+/* .photo-frame img {
+    max-width: 95%;
+    max-height: 95%;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    transition: opacity 0.3s ease-in-out;
+} */
+/* --- UPDATED MEDIA STYLES --- */
+
+/* Apply to BOTH Image and Video tags */
+.media-content {
+    max-width: 95%;
+    max-height: 95%;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    
+    /* Smooth fade transition */
+    transition: opacity 0.3s ease-in-out;
+    
+    /* Ensure object-fit keeps aspect ratio nice */
+    object-fit: contain; 
+}
+
+/* Delete the old ".photo-frame img" rule, use the one above instead! */
+
+/* 4. Navigation Arrows */
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: #d4af37; /* Gold arrows */
+    border: 2px solid #d4af37;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.nav-btn:hover {
+    background: #d4af37;
+    color: #000;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.prev { left: 20px; }
+.next { right: 20px; }
+
+/* 5. Music Player */
+.music-player {
+    margin-top: 20px;
+    color: #aaa;
+}
+
+#music-btn {
+    background: transparent;
+    border: 1px solid #aaa;
+    color: #aaa;
+    padding: 5px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+#music-btn:hover {
+    border-color: #fff;
+    color: #fff;
+}

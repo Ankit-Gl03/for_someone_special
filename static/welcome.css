@@ -1,0 +1,47 @@
+/* --- SOUND TOGGLE BUTTON (Fixed) --- */
+.sound-toggle-btn {
+    /* 1. Positioning: Bottom Left */
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 10000; /* Super high to sit on top of everything */
+
+    /* 2. Shape & Size */
+    width: 50px; /* Slightly smaller for better aesthetic */
+    height: 50px;
+    border-radius: 50%;
+    
+    /* 3. Colors */
+    background-color: white;
+    border: 3px solid #ff4d6d;
+    color: #ff4d6d;
+    
+    /* 4. Alignment */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+    transition: transform 0.2s ease, background-color 0.2s;
+}
+
+/* Ensure SVGs fit perfectly */
+.sound-toggle-btn svg {
+    width: 24px;
+    height: 24px;
+    /* This ensures they don't stack weirdly */
+    display: block; 
+}
+
+/* Hover Effect */
+.sound-toggle-btn:hover {
+    transform: scale(1.1);
+    background-color: #ff4d6d;
+    color: white; 
+}
+
+/* 5. THE MAGIC HIDER */
+/* This MUST be !important to override the display:block above */
+.hidden {
+    display: none !important;
+}

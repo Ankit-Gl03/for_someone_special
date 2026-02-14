@@ -1,0 +1,374 @@
+/* --- UNIVERSAL SETUP --- */
+html {
+    /* CRITICAL: This fills the "loading" gap with pink */
+    background-color: #ffe6e6; 
+    height: 100%;
+}
+
+/* --- GLOBAL CUSTOM CURSOR (FIXED) --- */
+
+/* 1. The "Nuclear" Option: Force cursor on EVERYTHING */
+/* This ensures it works on the background, text, images, etc. */
+* {
+    /* Use the path that was working for your buttons */
+    cursor: url('images/cursor/cursor.cur'), auto !important;
+}
+
+/* 2. Interactive Elements (Hover State) */
+/* We just change the fallback from 'auto' to 'pointer' so the browser knows it's clickable */
+a, 
+button, 
+input, 
+textarea, 
+select, 
+label, 
+.start-btn, 
+.clickable {
+    cursor: url('images/cursor/cursor.cur'), pointer !important; 
+}
+
+/* 3. HTML & Body Specifics (Backup) */
+html, body {
+    height: 100%;
+    margin: 0;
+    cursor: url('images/cursor/cursor.cur'), auto; 
+}
+/* --- FORCE CURSOR ON TEXT INPUTS --- */
+
+/* 1. Target inputs specifically */
+input, 
+textarea, 
+input[type="text"], 
+input[type="password"] {
+    /* "text" is the fallback, but the image comes first */
+    cursor: url('images/cursor/cursor.cur'), text !important; 
+}
+
+/* 2. Target the active/typing state */
+input:focus, 
+textarea:focus, 
+input:active {
+    cursor: url('images/cursor/cursor.cur'), text !important; 
+}
+
+/* 3. Target the placeholder text (just in case) */
+::placeholder {
+    cursor: url('images/cursor/cursor.cur'), text !important;
+}
+/* cursor code ends */
+
+body {
+    background-color: #ffe6e6;
+    margin: 0;
+    padding: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    overflow-x: hidden; /* No side scrollbars */
+    width: 100vw;
+    height: 100vh;
+}
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffe6e6; /* Cute light pink background */
+    font-family: 'Comic Sans MS', 'Arial', sans-serif; /* Playful font */
+    overflow: hidden; /* Stops scrollbars when button moves */
+}
+
+.container {
+    text-align: center;
+    position: relative;
+}
+
+h1 {
+    color: #ff4d6d;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+img {
+    width: 250px; /* Adjust size of Bubu Dudu */
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.btn-group {
+    margin-top: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.2s;
+}
+
+#yes-btn {
+    background-color: #ff4d6d;
+    color: white;
+    font-weight: bold;
+}
+
+#yes-btn:hover {
+    background-color: #d63353;
+    transform: scale(1.1); /* Grows slightly when hovered */
+}
+
+#no-btn {
+    background-color: white;
+    color: #ff4d6d;
+    border: 2px solid #ff4d6d;
+    
+    /* NEW: Allows it to float anywhere on screen */
+    /* position: fixed;  */
+    
+    /* NEW: Makes the movement smooth (wandering effect) */
+    transition: all 0.5s ease; 
+    
+    /* Ensure it sits on top of everything */
+    z-index: 1000; 
+}
+/* --- WELCOME PAGE STYLES --- */
+.welcome-body {
+    background-color: #ffccdd; /* Slightly different pink for welcome */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    text-align: center;
+}
+
+.welcome-container h1 {
+    color: #d63353;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* Wrapper to hold image and eyes together */
+.character-wrapper {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+.bubu-welcome {
+    width: 250px;
+    border-radius: 20px;
+}
+
+/* THE EYES (Adjust 'top' and 'left' to fit your specific image face!)
+.eyes {
+    position: absolute;
+    top: 35%;  */
+    /* Move this up/down to match Bubu's face */
+    /* left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;  */
+    /* Space between eyes */
+/* }
+
+.eye {
+    width: 25px;
+    height: 35px;
+    background: white;
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #333;
+}
+
+.ball {
+    width: 12px;
+    height: 12px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);  */
+    /* Centers the pupil */
+/* } */
+
+/* START BUTTON */
+/* .start-btn {
+    display: inline-block;
+    padding: 15px 40px;
+    font-size: 1.5rem;
+    background-color: #ff4d6d;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: transform 0.2s, background 0.2s;
+    border: 3px solid white;
+} */
+
+/* .start-btn:hover {
+    transform: scale(1.1);
+    background-color: #ff0066;
+} */
+ /* --- THE EYES (Corrected Position) --- */
+.eyes {
+    position: absolute;
+    /* Moved UP from 55% to 32% to fit Bubu's face */
+    top: 26.7%; 
+    left: 68%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 47px; 
+}
+
+.eye {
+    width: 18px;
+    height: 18px;
+    background: white; 
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+    /* Border to make the white eye visible on white fur */
+    border: 2px solid black; 
+}
+
+.ball {
+    width: 10px;
+    height: 10px;
+    background: black; 
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+}
+
+/* --- THE START BUTTON (Restored Styling) --- */
+.start-btn {
+    /* Basic Box Styling */
+    display: inline-block;
+    padding: 15px 40px;
+    margin-top: 20px; /* added space between bear and button */
+    
+    /* Text Styling */
+    font-size: 1.5rem;
+    color: white;
+    text-decoration: none; /* Removes the blue underline */
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    
+    /* Color & Shape */
+    background-color: #ff4d6d;
+    border-radius: 50px;
+    border: 3px solid white;
+    
+    /* Animation settings */
+    transition: transform 0.2s, background 0.2s;
+    cursor: pointer;
+}
+
+.start-btn:hover {
+    transform: scale(1.1);
+    background-color: #ff0066;
+}
+/* --- BLOOM SWIRL BACKGROUND (Fixed) --- */
+#swirl-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    
+    /* CHANGE: Set to 0 so it sits ON TOP of the pink background */
+    z-index: 0; 
+}
+
+/* CHANGE: We must ensure the text/images sit ON TOP of the swirls */
+.welcome-container {
+    position: relative;
+    z-index: 10; 
+}
+
+.bloom-swirl {
+    position: absolute;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.8) 0%, rgba(255, 182, 193, 0.4) 60%, transparent 100%);
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+    filter: blur(5px);
+    opacity: 0; /* Start invisible */
+    
+    /* Ensure the animation name matches the keyframes below */
+    animation: floatAndSpin linear infinite;
+}
+
+
+/* The Animation: Moves up and rotates */
+@keyframes floatAndSpin {
+    0% {
+        transform: translateY(100vh) rotate(0deg) scale(0.5);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.8;
+    }
+    80% {
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(-20vh) rotate(360deg) scale(1.2);
+        opacity: 0;
+    }
+}
+
+/* --- PREMIUM SLICK Page TRANSITIONS --- */
+
+/* 1. Ensure the background behind the moving pages is PINK, not white */
+html, body {
+    background-color: #ffe6e6; /* Matches your theme */
+    overflow-x: hidden; /* No scrollbars during move */
+    width: 100vw;
+    height: 100vh;
+}
+
+/* 2. The "Exit" Animation (Welcome Page leaving) */
+/* It slides Left AND shrinks slightly for depth */
+@keyframes slickExit {
+    0% { 
+        transform: translateX(0) scale(1);
+        opacity: 1;
+        filter: blur(0px);
+    }
+    100% { 
+        transform: translateX(-100%) scale(0.9);
+        opacity: 0;
+        filter: blur(5px); /* Adds motion blur feel */
+    }
+}
+
+/* 3. The "Enter" Animation (Proposal Page arriving) */
+/* It starts Right, smaller, and zooms into place */
+@keyframes slickEnter {
+    0% { 
+        transform: translateX(100%) scale(0.9);
+        opacity: 0;
+    }
+    100% { 
+        transform: translateX(0) scale(1);
+        opacity: 1;
+    }
+}
+
+/* 4. The Classes */
+.page-exit {
+    /* cubic-bezier makes it start fast and slow down smoothly */
+    animation: slickExit 0.5s forwards cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.page-enter {
+    animation: slickEnter 0.5s forwards cubic-bezier(0.22, 1, 0.36, 1);
+}
